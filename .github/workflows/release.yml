@@ -23,7 +23,7 @@ jobs:
           CGO_ENABLED: "0"
           GOOS: darwin
           GOARCH: arm64
-      - uses: actions/attest-build-provenance@v4.2.2
+      - uses: actions/attest@v4.2.2
         with:
           subject-path: devlease-darwin-arm64
       - run: gh release create "$GITHUB_REF_NAME" devlease-darwin-arm64 --verify-tag --generate-notes
